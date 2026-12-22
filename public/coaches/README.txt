@@ -1,0 +1,1 @@
+Ustoz rasmlarini shu papkaga qo'ying: boomstra.jpg, schwarzman.jpg, georgiev.jpg, valneris.jpg, chizhov.jpg, shaibakov.jpg, groenendijk.jpg, baliakin.jpg, ndjofang.jpg (faqat ruxsat olingan rasmlar). Rasm bo'lmasa, bosh harflar ko'rsatiladi.
